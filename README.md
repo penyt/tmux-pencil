@@ -56,6 +56,10 @@ If you no longer need the script, feel free to delete it:
 rm tmux-pencil.sh
 ```
 
+## DEMO  
+![demo](https://github.com/penyt/tmux-pencil/blob/21169ebc630b892efc11672e1bf5ca950fbe79e3/demo.png)  
+[demo video](https://youtu.be/YTC2ED4U6OA?si=t07tWejPZbQj5pN5)
+
 # Support & Donate
 Thanks for using tmux-pencil! Don’t forget to ⭐️ the repo if you like it.
 
